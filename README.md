@@ -23,14 +23,9 @@ PR5_Asian_Paints_Dashboard/
 * *Fact Tables (4):*
   * FactSales.csv — Transaction-level sales, discount, cost, and profit data
   * FactDealerVisits.csv — Sales representative visits and revenue generated
-  * FactInventory.csv — Opening and closing stock levels across products and regions
-  * FactTargets.csv — Revenue and profit targets by date, region, and product
 * *Dimension Tables (5):*
   * DimDate.csv — Calendar hierarchy (Date, Year, Quarter, Month, MonthName)
   * DimProduct.csv — Product catalog (Category, SubCategory, ProductName)
-  * DimRegion.csv — Geographic hierarchy (Region, Zone, State, City)
-  * DimDealer.csv — Dealer master (DealerName, DealerType, City, State)
-  * DimCustomer.csv — Customer details and segmentation
 * *Supporting Tables (2):*
   * MarketingCampaigns.csv — Campaign budgets and actual spends
   * ProductCostMaster.csv — Manufacturing, packaging, and transportation costs
